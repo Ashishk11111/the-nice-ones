@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T11:08:42.365315+00:00",
+ "updated": "2026-11-28T19:20:40.576347+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 889,
+   "listed": 888,
    "fresh": 0
   },
   {
@@ -33,7 +33,7 @@
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 369,
+   "listed": 371,
    "fresh": 0
   },
   {
@@ -201,7 +201,7 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 272,
+   "listed": 270,
    "fresh": 0
   },
   {
@@ -215,7 +215,7 @@
    "name": "Mastercard",
    "source": "wd",
    "status": "working",
-   "listed": 181,
+   "listed": 179,
    "fresh": 1
   },
   {
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 583,
+   "listed": 589,
    "fresh": 0
   },
   {
@@ -285,7 +285,7 @@
    "name": "Db",
    "source": "wd",
    "status": "working",
-   "listed": 195,
+   "listed": 193,
    "fresh": 1
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 369,
+   "listed": 371,
    "fresh": 0
   },
   {
