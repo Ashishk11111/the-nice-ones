@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T19:20:40.576347+00:00",
+ "updated": "2026-11-29T00:57:13.939364+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 888,
+   "listed": 889,
    "fresh": 0
   },
   {
@@ -33,7 +33,7 @@
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 371,
+   "listed": 376,
    "fresh": 0
   },
   {
@@ -75,7 +75,7 @@
    "name": "coinbase",
    "source": "gh",
    "status": "working",
-   "listed": 256,
+   "listed": 257,
    "fresh": 0
   },
   {
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 165,
+   "listed": 164,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 297,
+   "listed": 298,
    "fresh": 0
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 371,
+   "listed": 376,
    "fresh": 0
   },
   {
@@ -692,7 +692,7 @@
    "source": "amazon",
    "status": "working",
    "listed": 100,
-   "fresh": 1
+   "fresh": 0
   }
  ]
 }
