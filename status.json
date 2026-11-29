@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:57:13.939364+00:00",
+ "updated": "2026-11-29T08:16:20.919008+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 589,
+   "listed": 578,
    "fresh": 0
   },
   {
@@ -313,7 +313,7 @@
    "name": "Aptiv",
    "source": "wd",
    "status": "working",
-   "listed": 230,
+   "listed": 231,
    "fresh": 1
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 298,
+   "listed": 316,
    "fresh": 0
   },
   {
@@ -453,7 +453,7 @@
    "name": "Brex",
    "source": "gh",
    "status": "working",
-   "listed": 266,
+   "listed": 262,
    "fresh": 0
   },
   {
@@ -656,7 +656,7 @@
    "name": "Sumo Logic",
    "source": "gh",
    "status": "working",
-   "listed": 26,
+   "listed": 25,
    "fresh": 0
   },
   {
