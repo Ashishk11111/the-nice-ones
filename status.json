@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:16:20.919008+00:00",
+ "updated": "2026-11-29T17:19:07.212082+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -47,8 +47,8 @@
    "name": "rubrik",
    "source": "gh",
    "status": "working",
-   "listed": 231,
-   "fresh": 1
+   "listed": 238,
+   "fresh": 0
   },
   {
    "name": "groww",
@@ -208,7 +208,7 @@
    "name": "NVIDIA",
    "source": "wd",
    "status": "working",
-   "listed": 282,
+   "listed": 281,
    "fresh": 0
   },
   {
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 578,
+   "listed": 587,
    "fresh": 0
   },
   {
@@ -355,7 +355,7 @@
    "name": "Jda",
    "source": "wd",
    "status": "working",
-   "listed": 136,
+   "listed": 139,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 316,
+   "listed": 317,
    "fresh": 0
   },
   {
@@ -656,7 +656,7 @@
    "name": "Sumo Logic",
    "source": "gh",
    "status": "working",
-   "listed": 25,
+   "listed": 24,
    "fresh": 0
   },
   {
