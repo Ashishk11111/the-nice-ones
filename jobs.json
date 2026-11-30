@@ -1,12 +1,39 @@
 {
- "updated": "2026-11-30T05:12:38.634630+00:00",
+ "updated": "2026-11-30T17:49:15.604442+00:00",
  "jobs": [
   {
-   "company": "Aptiv",
-   "title": "Software Engineer",
+   "company": "Adobe",
+   "title": "Software Development Engineer 3",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822",
+   "posted": "2026-11-30T17:49:15.604442+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Db",
+   "title": "QA Engineer for F2B Test Management, AS",
+   "location": "Pune - Margarpatta",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/QA-Engineer-for-F2B-Test-Management--AS_R0458033",
+   "posted": "2026-11-30T17:49:15.604442+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Hitachi",
+   "title": "Power Apps, Power Automate Developer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Power-Apps--Power-Automate-Developer_R0146814",
+   "posted": "2026-11-30T17:49:15.604442+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "New Relic",
+   "title": "Software Engineer 2",
    "location": "Bangalore, India",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Software-Engineer_J000705589",
-   "posted": "2026-11-30T05:12:38.634630+00:00",
+   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
+   "posted": "2026-11-30T00:57:04-05:00",
    "fit": "maybe",
    "why": ""
   },
@@ -15,7 +42,7 @@
    "title": "Vice President, Data Engineering",
    "location": "Hyderabad, India",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Hyderabad-India/Vice-President--Data-Engineering_R-292460",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -24,7 +51,7 @@
    "title": "Full stack Engineer, AS",
    "location": "Pune - Margarpatta",
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/GCP-Data---AI-Engineer--AS_R0435301",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -33,7 +60,7 @@
    "title": "Sr Test & Validation Engineer - 5G Core (SMF)",
    "location": "Bangalore, India",
    "url": "https://mavenir.wd1.myworkdayjobs.com/Mavenir_Careers/job/Bangalore-India/Sr-Test---Validation-Engineer---5G-Core--SMF-_R0016541-1",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -42,7 +69,7 @@
    "title": "Secondary Design Engineer",
    "location": "Savli, Gujarat, India",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Savli-Gujarat-India/Secondary-Design-Engineer_R0153893",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -51,7 +78,7 @@
    "title": "Primary Design Engineer",
    "location": "Savli, Gujarat, India",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Savli-Gujarat-India/Primary-Design-Engineer_R0153875",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -60,7 +87,7 @@
    "title": "Mechanical Design Engineer",
    "location": "Savli, Gujarat, India",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Savli-Gujarat-India/Mechanical-Design-Engineer_R0152476",
-   "posted": "2026-11-28T05:12:38.634630+00:00",
+   "posted": "2026-11-27T17:49:15.604442+00:00",
    "fit": "maybe",
    "why": ""
   }
