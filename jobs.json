@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:33:43.012978+00:00",
+ "updated": "2026-12-04T22:54:03.129084+00:00",
  "jobs": [
   {
    "company": "Amazon",
@@ -29,6 +29,15 @@
    "why": ""
   },
   {
+   "company": "Salesforce",
+   "title": "Systems Engineer / Level 6 or Level 7, Workday",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Systems-Engineer--lLevel-6---7-_JR366389",
+   "posted": "2026-12-03T22:54:03.129084+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
    "company": "sarvam",
    "title": "Backend Engineer - API Team",
    "location": "Bengaluru",
@@ -47,20 +56,29 @@
    "why": ""
   },
   {
+   "company": "Salesforce",
+   "title": "Systems Engineer (Level 6 or 7), Workday",
+   "location": "3 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Systems-Engineer--Level-6-or-7-_JR366398",
+   "posted": "2026-12-02T22:54:03.129084+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Salesforce",
+   "title": "Software Engineering PMTS (Apache, Kafka, Terraform)",
+   "location": "India - Hyderabad",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744",
+   "posted": "2026-12-02T22:54:03.129084+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
    "company": "Pure Storage",
    "title": "Member of Technical Staff",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8336344",
    "posted": "2026-12-02T09:07:26-05:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Flexerasoftware",
-   "title": "Member of Technical Staff",
-   "location": "Bangalore",
-   "url": "https://flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware/job/Bangalore/Member-of-Technical-Staff_17767",
-   "posted": "2026-12-01T15:33:43.012978+00:00",
    "fit": "maybe",
    "why": ""
   }

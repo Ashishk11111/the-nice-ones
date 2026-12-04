@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-04T15:33:43.012978+00:00",
+ "updated": "2026-12-04T22:54:03.129084+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 858,
+   "listed": 848,
    "fresh": 0
   },
   {
    "name": "mongodb",
    "source": "gh",
    "status": "working",
-   "listed": 427,
+   "listed": 433,
    "fresh": 0
   },
   {
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 537,
+   "listed": 539,
    "fresh": 0
   },
   {
    "name": "twilio",
    "source": "gh",
    "status": "working",
-   "listed": 105,
+   "listed": 102,
    "fresh": 0
   },
   {
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 362,
+   "listed": 365,
    "fresh": 0
   },
   {
    "name": "okta",
    "source": "gh",
    "status": "working",
-   "listed": 365,
+   "listed": 361,
    "fresh": 0
   },
   {
    "name": "rubrik",
    "source": "gh",
    "status": "working",
-   "listed": 228,
+   "listed": 230,
    "fresh": 0
   },
   {
@@ -61,7 +61,7 @@
    "name": "stripe",
    "source": "gh",
    "status": "working",
-   "listed": 756,
+   "listed": 750,
    "fresh": 0
   },
   {
@@ -75,21 +75,21 @@
    "name": "coinbase",
    "source": "gh",
    "status": "working",
-   "listed": 262,
+   "listed": 260,
    "fresh": 0
   },
   {
    "name": "fivetran",
    "source": "gh",
    "status": "working",
-   "listed": 187,
+   "listed": 186,
    "fresh": 0
   },
   {
    "name": "scaleai",
    "source": "gh",
    "status": "working",
-   "listed": 162,
+   "listed": 161,
    "fresh": 0
   },
   {
@@ -110,7 +110,7 @@
    "name": "scopely",
    "source": "gh",
    "status": "working",
-   "listed": 157,
+   "listed": 162,
    "fresh": 0
   },
   {
@@ -131,7 +131,7 @@
    "name": "dunnhumby",
    "source": "gh",
    "status": "working",
-   "listed": 50,
+   "listed": 51,
    "fresh": 0
   },
   {
@@ -193,22 +193,22 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "working",
-   "listed": 29,
-   "fresh": 0
-  },
-  {
-   "name": "Salesforce",
-   "source": "wd",
    "status": "failed",
    "listed": 0,
    "fresh": 0
   },
   {
-   "name": "NVIDIA",
+   "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 40,
+   "listed": 60,
+   "fresh": 3
+  },
+  {
+   "name": "NVIDIA",
+   "source": "wd",
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 200,
+   "listed": 60,
    "fresh": 0
   },
   {
@@ -277,8 +277,8 @@
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -305,15 +305,15 @@
   {
    "name": "Flexerasoftware",
    "source": "wd",
-   "status": "working",
-   "listed": 7,
-   "fresh": 1
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 1,
    "fresh": 0
   },
   {
@@ -376,7 +376,7 @@
    "name": "Datadog",
    "source": "gh",
    "status": "working",
-   "listed": 390,
+   "listed": 391,
    "fresh": 0
   },
   {
@@ -390,14 +390,14 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 148,
+   "listed": 146,
    "fresh": 0
   },
   {
    "name": "Reddit",
    "source": "gh",
    "status": "working",
-   "listed": 167,
+   "listed": 169,
    "fresh": 0
   },
   {
@@ -418,42 +418,42 @@
    "name": "Lyft",
    "source": "gh",
    "status": "working",
-   "listed": 144,
+   "listed": 148,
    "fresh": 0
   },
   {
    "name": "Dropbox",
    "source": "gh",
    "status": "working",
-   "listed": 74,
+   "listed": 78,
    "fresh": 0
   },
   {
    "name": "Asana",
    "source": "gh",
    "status": "working",
-   "listed": 106,
+   "listed": 111,
    "fresh": 0
   },
   {
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 299,
+   "listed": 298,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 179,
+   "listed": 182,
    "fresh": 0
   },
   {
    "name": "Brex",
    "source": "gh",
    "status": "working",
-   "listed": 267,
+   "listed": 262,
    "fresh": 0
   },
   {
@@ -467,7 +467,7 @@
    "name": "Vercel",
    "source": "gh",
    "status": "working",
-   "listed": 82,
+   "listed": 81,
    "fresh": 0
   },
   {
@@ -481,14 +481,14 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 652,
+   "listed": 663,
    "fresh": 0
   },
   {
    "name": "OpenAI",
    "source": "ashby",
    "status": "working",
-   "listed": 884,
+   "listed": 882,
    "fresh": 1
   },
   {
@@ -509,49 +509,49 @@
    "name": "Plaid",
    "source": "ashby",
    "status": "working",
-   "listed": 145,
+   "listed": 140,
    "fresh": 0
   },
   {
    "name": "Palantir",
    "source": "lever",
    "status": "working",
-   "listed": 303,
+   "listed": 302,
    "fresh": 0
   },
   {
    "name": "Snowflake",
    "source": "ashby",
    "status": "working",
-   "listed": 396,
+   "listed": 399,
    "fresh": 0
   },
   {
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 373,
+   "listed": 371,
    "fresh": 0
   },
   {
    "name": "PagerDuty",
    "source": "gh",
    "status": "working",
-   "listed": 50,
+   "listed": 51,
    "fresh": 0
   },
   {
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 43,
+   "listed": 42,
    "fresh": 0
   },
   {
    "name": "Netskope",
    "source": "gh",
    "status": "working",
-   "listed": 129,
+   "listed": 131,
    "fresh": 0
   },
   {
@@ -635,7 +635,7 @@
    "name": "Scale AI",
    "source": "gh",
    "status": "working",
-   "listed": 162,
+   "listed": 161,
    "fresh": 0
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 362,
+   "listed": 365,
    "fresh": 0
   },
   {
@@ -670,7 +670,7 @@
    "name": "Amplitude",
    "source": "ashby",
    "status": "working",
-   "listed": 50,
+   "listed": 51,
    "fresh": 0
   },
   {
