@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T06:55:36.314837+00:00",
+ "updated": "2026-12-04T15:33:43.012978+00:00",
  "jobs": [
+  {
+   "company": "Amazon",
+   "title": "Data Engineer I, ISS Central Science and Analytics",
+   "location": "IN, KA, Bengaluru",
+   "url": "https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics",
+   "posted": "2026-12-04T00:00:00+00:00",
+   "fit": "fresher",
+   "why": "Engineer I"
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Member of Technical Staff - Site Reliability Engineering",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8324417",
+   "posted": "2026-12-04T02:12:02-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
   {
    "company": "Pure Storage",
    "title": "Technical Service Engineer, Portworx",
@@ -34,6 +52,15 @@
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8336344",
    "posted": "2026-12-02T09:07:26-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Flexerasoftware",
+   "title": "Member of Technical Staff",
+   "location": "Bangalore",
+   "url": "https://flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware/job/Bangalore/Member-of-Technical-Staff_17767",
+   "posted": "2026-12-01T15:33:43.012978+00:00",
    "fit": "maybe",
    "why": ""
   }
