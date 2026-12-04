@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T08:30:07.968891+00:00",
+ "updated": "2026-12-04T06:55:36.314837+00:00",
  "jobs": [
   {
-   "company": "Hitachi",
-   "title": "Project Engineering - Intern",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Project-Engineering---Intern_R0136502",
-   "posted": "2026-12-02T08:30:07.968891+00:00",
-   "fit": "fresher",
-   "why": "Intern"
+   "company": "Pure Storage",
+   "title": "Technical Service Engineer, Portworx",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8437985",
+   "posted": "2026-12-03T23:37:05-05:00",
+   "fit": "maybe",
+   "why": ""
   },
   {
-   "company": "Salesforce",
-   "title": "Software Engineering, MTS (Backend)",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
-   "posted": "2026-12-03T08:30:07.968891+00:00",
+   "company": "sarvam",
+   "title": "Backend Engineer - API Team",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "posted": "2026-12-03T11:39:16.950000+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -34,60 +34,6 @@
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8336344",
    "posted": "2026-12-02T09:07:26-05:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Salesforce",
-   "title": "Systems Engineer (Level 6 or 7), Workday",
-   "location": "3 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Systems-Engineer--Level-6-or-7-_JR366398",
-   "posted": "2026-12-02T08:30:07.968891+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering PMTS (Apache, Kafka, Terraform)",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS_JR359744",
-   "posted": "2026-12-02T08:30:07.968891+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Aptiv",
-   "title": "Member of Technical Staff - Kernel/BSP",
-   "location": "IND Bangalore, India (2), SEZ - WR",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/IND-Bangalore-India-2-SEZ---WR/Member-of-Technical-Staff---Kernel-BSP_J000704217",
-   "posted": "2026-12-02T08:30:07.968891+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Flexerasoftware",
-   "title": "Member of Technical Staff",
-   "location": "Bangalore",
-   "url": "https://flexerasoftware.wd1.myworkdayjobs.com/FlexeraSoftware/job/Bangalore/Member-of-Technical-Staff_17767",
-   "posted": "2026-12-01T08:30:07.968891+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Adobe",
-   "title": "Software Development Engineer 3",
-   "location": "Bangalore",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822",
-   "posted": "2026-11-30T08:30:07.968891+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering LMTS, Workday",
-   "location": "3 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-LMTS_JR366708",
-   "posted": "2026-11-30T08:30:07.968891+00:00",
    "fit": "maybe",
    "why": ""
   }
