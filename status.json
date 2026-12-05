@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:59:13.728298+00:00",
+ "updated": "2026-12-05T21:10:50.550194+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -26,7 +26,7 @@
    "name": "twilio",
    "source": "gh",
    "status": "working",
-   "listed": 102,
+   "listed": 103,
    "fresh": 0
   },
   {
@@ -201,7 +201,7 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 299,
+   "listed": 302,
    "fresh": 2
   },
   {
@@ -250,8 +250,8 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 200,
-   "fresh": 1
+   "listed": 20,
+   "fresh": 0
   },
   {
    "name": "Zendesk",
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 144,
+   "listed": 145,
    "fresh": 0
   },
   {
@@ -439,21 +439,21 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 298,
+   "listed": 292,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 182,
+   "listed": 181,
    "fresh": 0
   },
   {
    "name": "Brex",
    "source": "gh",
    "status": "working",
-   "listed": 262,
+   "listed": 260,
    "fresh": 0
   },
   {
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 668,
+   "listed": 667,
    "fresh": 0
   },
   {
@@ -586,8 +586,8 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 437,
-   "fresh": 3
+   "listed": 436,
+   "fresh": 2
   },
   {
    "name": "Confluent",
@@ -663,7 +663,7 @@
    "name": "Mixpanel",
    "source": "gh",
    "status": "working",
-   "listed": 36,
+   "listed": 35,
    "fresh": 0
   },
   {
