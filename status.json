@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-05T03:58:46.053533+00:00",
+ "updated": "2026-12-05T12:59:13.728298+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 846,
+   "listed": 847,
    "fresh": 0
   },
   {
    "name": "mongodb",
    "source": "gh",
    "status": "working",
-   "listed": 433,
+   "listed": 432,
    "fresh": 0
   },
   {
@@ -200,9 +200,9 @@
   {
    "name": "Salesforce",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 299,
+   "fresh": 2
   },
   {
    "name": "NVIDIA",
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 667,
+   "listed": 668,
    "fresh": 0
   },
   {
@@ -586,7 +586,7 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 438,
+   "listed": 437,
    "fresh": 3
   },
   {
@@ -600,7 +600,7 @@
    "name": "Paytm",
    "source": "lever",
    "status": "working",
-   "listed": 182,
+   "listed": 184,
    "fresh": 0
   },
   {
