@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T11:11:11.776456+00:00",
+ "updated": "2026-12-06T19:40:52.094492+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 846,
+   "listed": 845,
    "fresh": 0
   },
   {
@@ -19,7 +19,7 @@
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 539,
+   "listed": 540,
    "fresh": 0
   },
   {
@@ -188,7 +188,7 @@
    "source": "ashby",
    "status": "working",
    "listed": 47,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "name": "Adobe",
@@ -201,7 +201,7 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 303,
+   "listed": 301,
    "fresh": 1
   },
   {
@@ -242,15 +242,15 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "working",
-   "listed": 11,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 321,
+   "listed": 404,
    "fresh": 1
   },
   {
@@ -277,8 +277,8 @@
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 60,
    "fresh": 0
   },
   {
@@ -305,15 +305,15 @@
   {
    "name": "Flexerasoftware",
    "source": "wd",
-   "status": "working",
-   "listed": 14,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 40,
    "fresh": 0
   },
   {
@@ -326,9 +326,9 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 22,
+   "fresh": 1
   },
   {
    "name": "Ciena",
@@ -341,7 +341,7 @@
    "name": "Hitachi",
    "source": "wd",
    "status": "working",
-   "listed": 35,
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -361,8 +361,8 @@
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "working",
-   "listed": 24,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 291,
+   "listed": 298,
    "fresh": 0
   },
   {
@@ -530,7 +530,7 @@
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 368,
+   "listed": 369,
    "fresh": 0
   },
   {
@@ -544,7 +544,7 @@
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 42,
+   "listed": 40,
    "fresh": 0
   },
   {
