@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T21:10:50.550194+00:00",
+ "updated": "2026-12-06T02:53:23.392389+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 847,
+   "listed": 846,
    "fresh": 0
   },
   {
@@ -40,7 +40,7 @@
    "name": "okta",
    "source": "gh",
    "status": "working",
-   "listed": 360,
+   "listed": 359,
    "fresh": 0
   },
   {
@@ -193,8 +193,8 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 38,
    "fresh": 0
   },
   {
@@ -207,8 +207,8 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 40,
    "fresh": 0
   },
   {
@@ -250,8 +250,8 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 20,
-   "fresh": 0
+   "listed": 200,
+   "fresh": 1
   },
   {
    "name": "Zendesk",
@@ -270,15 +270,15 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 75,
    "fresh": 0
   },
   {
@@ -312,9 +312,9 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 21,
+   "fresh": 1
   },
   {
    "name": "Wabtec",
@@ -333,8 +333,8 @@
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 6,
    "fresh": 0
   },
   {
@@ -354,8 +354,8 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -439,14 +439,14 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 292,
+   "listed": 291,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 181,
+   "listed": 179,
    "fresh": 0
   },
   {
@@ -586,7 +586,7 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 436,
+   "listed": 437,
    "fresh": 2
   },
   {
