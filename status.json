@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:40:52.094492+00:00",
+ "updated": "2026-12-07T01:37:42.212590+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -61,7 +61,7 @@
    "name": "stripe",
    "source": "gh",
    "status": "working",
-   "listed": 750,
+   "listed": 751,
    "fresh": 0
   },
   {
@@ -193,8 +193,8 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 66,
    "fresh": 0
   },
   {
@@ -207,23 +207,23 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 60,
    "fresh": 0
   },
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 64,
    "fresh": 0
   },
   {
    "name": "Broadcom",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 21,
+   "fresh": 1
   },
   {
    "name": "Autodesk",
@@ -242,22 +242,22 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 21,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 404,
+   "listed": 264,
    "fresh": 1
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 22,
    "fresh": 0
   },
   {
@@ -278,7 +278,7 @@
    "name": "Motorolasolutions",
    "source": "wd",
    "status": "working",
-   "listed": 60,
+   "listed": 40,
    "fresh": 0
   },
   {
@@ -298,8 +298,8 @@
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -313,7 +313,7 @@
    "name": "Aptiv",
    "source": "wd",
    "status": "working",
-   "listed": 40,
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -327,8 +327,8 @@
    "name": "Transunion",
    "source": "wd",
    "status": "working",
-   "listed": 22,
-   "fresh": 1
+   "listed": 1,
+   "fresh": 0
   },
   {
    "name": "Ciena",
@@ -341,14 +341,14 @@
    "name": "Hitachi",
    "source": "wd",
    "status": "working",
-   "listed": 20,
+   "listed": 15,
    "fresh": 0
   },
   {
    "name": "Fico",
    "source": "wd",
    "status": "working",
-   "listed": 1,
+   "listed": 2,
    "fresh": 0
   },
   {
@@ -383,7 +383,7 @@
    "name": "GitLab",
    "source": "gh",
    "status": "working",
-   "listed": 231,
+   "listed": 230,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 298,
+   "listed": 299,
    "fresh": 0
   },
   {
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 667,
+   "listed": 666,
    "fresh": 0
   },
   {
@@ -692,7 +692,7 @@
    "source": "amazon",
    "status": "working",
    "listed": 100,
-   "fresh": 1
+   "fresh": 0
   }
  ]
 }
