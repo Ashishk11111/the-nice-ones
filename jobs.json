@@ -1,21 +1,12 @@
 {
- "updated": "2026-12-07T10:45:32.207941+00:00",
+ "updated": "2026-12-08T00:12:35.712432+00:00",
  "jobs": [
   {
-   "company": "Salesforce",
-   "title": "Systems Engineering Associate",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Systems-Engineering-Associate_JR368441",
-   "posted": "2026-12-07T10:45:32.207941+00:00",
-   "fit": "fresher",
-   "why": "Associate"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Data Engineering LMTS",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
-   "posted": "2026-12-07T10:45:32.207941+00:00",
+   "company": "elastic",
+   "title": "Site Reliability Engineer, Platform Infrastructure",
+   "location": "Australia; India",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
+   "posted": "2026-12-07T10:21:26-05:00",
    "fit": "maybe",
    "why": ""
   }
