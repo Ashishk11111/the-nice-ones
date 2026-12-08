@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-08T00:12:35.712432+00:00",
+ "updated": "2026-12-08T11:29:36.469881+00:00",
  "jobs": [
+  {
+   "company": "Salesforce",
+   "title": "Software Engineering AMTS",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+   "posted": "2026-12-08T11:29:36.469881+00:00",
+   "fit": "fresher",
+   "why": "new grad"
+  },
+  {
+   "company": "scopely",
+   "title": "Intern - QA Engineer - Royal Lounge Casino",
+   "location": "IN - Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008",
+   "posted": "2026-12-08T00:04:47-05:00",
+   "fit": "fresher",
+   "why": "Intern"
+  },
+  {
+   "company": "Amazon",
+   "title": "Data Engineer I",
+   "location": "IN, TS, Hyderabad",
+   "url": "https://www.amazon.jobs/en/jobs/10616803/data-engineer-i",
+   "posted": "2026-12-08T00:00:00+00:00",
+   "fit": "fresher",
+   "why": "Engineer I"
+  },
+  {
+   "company": "Walmart",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
+   "posted": "2026-12-08T11:29:36.469881+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "elastic",
+   "title": "Software Engineer, Platform Infrastructure",
+   "location": "India",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
+   "posted": "2026-12-08T05:11:08-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "sarvam",
+   "title": "Software Development Engineer 2",
+   "location": "Delhi",
+   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "posted": "2026-12-08T05:09:14.709000+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
   {
    "company": "elastic",
    "title": "Site Reliability Engineer, Platform Infrastructure",
