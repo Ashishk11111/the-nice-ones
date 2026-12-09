@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:21:52.147706+00:00",
+ "updated": "2026-12-09T22:57:00.217239+00:00",
  "jobs": [
   {
    "company": "Amazon",
@@ -29,11 +29,74 @@
    "why": "Engineer I"
   },
   {
+   "company": "Mastercard",
+   "title": "Vice President, Site Reliability Engineer",
+   "location": "Pune, India",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Site-Reliability-Engineer_R-293568",
+   "posted": "2026-12-09T22:57:00.217239+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "GitLab",
+   "title": "Quality Assurance Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+   "posted": "2026-12-09T05:42:50-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Amazon",
+   "title": "Data Engineer, Agentic Data Platform, Partner Data And Analytics",
+   "location": "IN, TN, Chennai",
+   "url": "https://www.amazon.jobs/en/jobs/10602106/data-engineer-agentic-data-platform-partner-data-and-analytics",
+   "posted": "2026-12-09T00:00:00+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Verification Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Software-Verification-Engineer_JR2031146",
+   "posted": "2026-12-08T22:57:00.217239+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Test Developer - Robotics",
+   "location": "India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Software-Test-Developer---Robotics_JR2030860",
+   "posted": "2026-12-08T22:57:00.217239+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
    "company": "Walmart",
    "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
    "location": "IN KA BANGALORE Home Office PTPP1",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
-   "posted": "2026-12-09T07:21:52.147706+00:00",
+   "posted": "2026-12-08T22:57:00.217239+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Motorolasolutions",
+   "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
+   "location": "Bangalore, India",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892",
+   "posted": "2026-12-08T22:57:00.217239+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Motorolasolutions",
+   "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
+   "location": "Bangalore, India",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer---Site-Reliability-Engineering---Cloud-Platform-and-Services_R70889",
+   "posted": "2026-12-08T22:57:00.217239+00:00",
    "fit": "maybe",
    "why": ""
   },
