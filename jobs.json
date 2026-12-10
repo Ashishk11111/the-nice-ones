@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:57:00.217239+00:00",
+ "updated": "2026-12-10T11:00:19.360248+00:00",
  "jobs": [
   {
    "company": "Amazon",
@@ -29,11 +29,29 @@
    "why": "Engineer I"
   },
   {
+   "company": "Salesforce",
+   "title": "Data Engineering LMTS",
+   "location": "India - Hyderabad",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
+   "posted": "2026-12-10T11:00:19.360248+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "commerceiq",
+   "title": "GTM Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8231399003",
+   "posted": "2026-12-10T00:44:53-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
    "company": "Mastercard",
    "title": "Vice President, Site Reliability Engineer",
    "location": "Pune, India",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Site-Reliability-Engineer_R-293568",
-   "posted": "2026-12-09T22:57:00.217239+00:00",
+   "posted": "2026-12-09T11:00:19.360248+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -56,56 +74,11 @@
    "why": ""
   },
   {
-   "company": "NVIDIA",
-   "title": "Software Verification Engineer",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Software-Verification-Engineer_JR2031146",
-   "posted": "2026-12-08T22:57:00.217239+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Test Developer - Robotics",
-   "location": "India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Software-Test-Developer---Robotics_JR2030860",
-   "posted": "2026-12-08T22:57:00.217239+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
    "company": "Walmart",
    "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
    "location": "IN KA BANGALORE Home Office PTPP1",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
-   "posted": "2026-12-08T22:57:00.217239+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Motorolasolutions",
-   "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
-   "location": "Bangalore, India",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892",
-   "posted": "2026-12-08T22:57:00.217239+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Motorolasolutions",
-   "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
-   "location": "Bangalore, India",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer---Site-Reliability-Engineering---Cloud-Platform-and-Services_R70889",
-   "posted": "2026-12-08T22:57:00.217239+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "elastic",
-   "title": "Software Engineer, Platform Infrastructure",
-   "location": "India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
-   "posted": "2026-12-08T05:11:08-05:00",
+   "posted": "2026-12-08T11:00:19.360248+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -115,15 +88,6 @@
    "location": "Delhi",
    "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
    "posted": "2026-12-08T05:09:14.709000+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "elastic",
-   "title": "Site Reliability Engineer, Platform Infrastructure",
-   "location": "Australia; India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
-   "posted": "2026-12-07T10:21:26-05:00",
    "fit": "maybe",
    "why": ""
   }
