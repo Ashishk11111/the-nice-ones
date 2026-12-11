@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:59:37.543740+00:00",
+ "updated": "2026-12-11T21:45:42.627547+00:00",
  "jobs": [
   {
    "company": "Db",
    "title": "Associate Engineer",
    "location": "Pune - Business Bay",
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Engineer--AS_R0449228",
-   "posted": "2026-12-10T04:59:37.543740+00:00",
+   "posted": "2026-12-11T21:45:42.627547+00:00",
    "fit": "fresher",
    "why": "Associate"
   },
@@ -20,29 +20,29 @@
    "why": "Engineer I"
   },
   {
-   "company": "scopely",
-   "title": "Intern - QA Engineer - Royal Lounge Casino",
-   "location": "IN - Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008",
-   "posted": "2026-12-08T00:04:47-05:00",
-   "fit": "fresher",
-   "why": "Intern"
+   "company": "Walmart",
+   "title": "Distinguished, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Software-Engineer_R-2676662-1",
+   "posted": "2026-12-11T21:45:42.627547+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "databricks",
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "posted": "2026-12-11T00:16:28-05:00",
+   "fit": "maybe",
+   "why": ""
   },
   {
    "company": "Salesforce",
    "title": "Data Engineering LMTS",
    "location": "India - Hyderabad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
-   "posted": "2026-12-11T04:59:37.543740+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Philips",
-   "title": "Embedded Test Engineer",
-   "location": "Pune",
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Embedded-Test-Engineer_596380",
-   "posted": "2026-12-11T04:59:37.543740+00:00",
+   "posted": "2026-12-10T21:45:42.627547+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -65,15 +65,6 @@
    "why": ""
   },
   {
-   "company": "Walmart",
-   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
-   "location": "IN KA BANGALORE Home Office PTPP1",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
-   "posted": "2026-12-09T04:59:37.543740+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
    "company": "Amazon",
    "title": "Data Engineer, Agentic Data Platform, Partner Data And Analytics",
    "location": "IN, TN, Chennai",
@@ -83,11 +74,11 @@
    "why": ""
   },
   {
-   "company": "sarvam",
-   "title": "Software Development Engineer 2",
-   "location": "Delhi",
-   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
-   "posted": "2026-12-08T05:09:14.709000+00:00",
+   "company": "Walmart",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
+   "location": "IN KA BANGALORE Home Office PTPP1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
+   "posted": "2026-12-08T21:45:42.627547+00:00",
    "fit": "maybe",
    "why": ""
   }
