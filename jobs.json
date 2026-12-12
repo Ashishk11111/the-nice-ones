@@ -1,30 +1,39 @@
 {
- "updated": "2026-12-11T21:45:42.627547+00:00",
+ "updated": "2026-12-12T11:38:03.183126+00:00",
  "jobs": [
   {
-   "company": "Db",
-   "title": "Associate Engineer",
-   "location": "Pune - Business Bay",
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Engineer--AS_R0449228",
-   "posted": "2026-12-11T21:45:42.627547+00:00",
+   "company": "Salesforce",
+   "title": "Software Engineering AMTS",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
+   "posted": "2026-12-12T11:38:03.183126+00:00",
    "fit": "fresher",
-   "why": "Associate"
+   "why": "new grad"
   },
   {
-   "company": "Amazon",
-   "title": "Data Engineer I, Translation Services Data and Analytics",
-   "location": "IN, TS, Hyderabad",
-   "url": "https://www.amazon.jobs/en/jobs/10624190/data-engineer-i-translation-services-data-and-analytics",
-   "posted": "2026-12-09T00:00:00+00:00",
+   "company": "Salesforce",
+   "title": "Software Engineering AMTS",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
+   "posted": "2026-12-12T11:38:03.183126+00:00",
    "fit": "fresher",
-   "why": "Engineer I"
+   "why": "new grad"
   },
   {
    "company": "Walmart",
    "title": "Distinguished, Software Engineer",
    "location": "IN KA BANGALORE Home Office PTPP1",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Software-Engineer_R-2676662-1",
-   "posted": "2026-12-11T21:45:42.627547+00:00",
+   "posted": "2026-12-11T11:38:03.183126+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Hitachi",
+   "title": "Back Office Developer",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Noida-Uttar-Pradesh-India/Back-Office-Developer_R0147561",
+   "posted": "2026-12-11T11:38:03.183126+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -42,7 +51,16 @@
    "title": "Data Engineering LMTS",
    "location": "India - Hyderabad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
-   "posted": "2026-12-10T21:45:42.627547+00:00",
+   "posted": "2026-12-10T11:38:03.183126+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling",
+   "location": "2 Locations",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625",
+   "posted": "2026-12-10T11:38:03.183126+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -52,33 +70,6 @@
    "location": "Bengaluru, Karnataka, India",
    "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8231399003",
    "posted": "2026-12-10T00:44:53-05:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "GitLab",
-   "title": "Quality Assurance Engineer",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "posted": "2026-12-09T05:42:50-05:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Amazon",
-   "title": "Data Engineer, Agentic Data Platform, Partner Data And Analytics",
-   "location": "IN, TN, Chennai",
-   "url": "https://www.amazon.jobs/en/jobs/10602106/data-engineer-agentic-data-platform-partner-data-and-analytics",
-   "posted": "2026-12-09T00:00:00+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Walmart",
-   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
-   "location": "IN KA BANGALORE Home Office PTPP1",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
-   "posted": "2026-12-08T21:45:42.627547+00:00",
    "fit": "maybe",
    "why": ""
   }
