@@ -1,39 +1,21 @@
 {
- "updated": "2026-12-12T11:38:03.183126+00:00",
+ "updated": "2026-12-13T03:34:40.597499+00:00",
  "jobs": [
   {
-   "company": "Salesforce",
-   "title": "Software Engineering AMTS",
-   "location": "2 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580",
-   "posted": "2026-12-12T11:38:03.183126+00:00",
-   "fit": "fresher",
-   "why": "new grad"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering AMTS",
-   "location": "2 Locations",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
-   "posted": "2026-12-12T11:38:03.183126+00:00",
-   "fit": "fresher",
-   "why": "new grad"
+   "company": "Adobe",
+   "title": "Information Systems Engineer 3",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Information-Systems-Engineer-3_R174160",
+   "posted": "2026-12-12T03:34:40.597499+00:00",
+   "fit": "maybe",
+   "why": ""
   },
   {
    "company": "Walmart",
    "title": "Distinguished, Software Engineer",
    "location": "IN KA BANGALORE Home Office PTPP1",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Software-Engineer_R-2676662-1",
-   "posted": "2026-12-11T11:38:03.183126+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "Hitachi",
-   "title": "Back Office Developer",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Noida-Uttar-Pradesh-India/Back-Office-Developer_R0147561",
-   "posted": "2026-12-11T11:38:03.183126+00:00",
+   "posted": "2026-12-12T03:34:40.597499+00:00",
    "fit": "maybe",
    "why": ""
   },
@@ -51,16 +33,7 @@
    "title": "Data Engineering LMTS",
    "location": "India - Hyderabad",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686",
-   "posted": "2026-12-10T11:38:03.183126+00:00",
-   "fit": "maybe",
-   "why": ""
-  },
-  {
-   "company": "NVIDIA",
-   "title": "System Software Engineer - GPU Profiling",
-   "location": "2 Locations",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625",
-   "posted": "2026-12-10T11:38:03.183126+00:00",
+   "posted": "2026-12-11T03:34:40.597499+00:00",
    "fit": "maybe",
    "why": ""
   },
