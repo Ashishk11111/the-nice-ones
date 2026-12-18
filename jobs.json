@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T18:31:19.045495+00:00",
+ "updated": "2026-12-18T22:33:21.603294+00:00",
  "jobs": [
+  {
+   "company": "NVIDIA",
+   "title": "System Security Software Engineer",
+   "location": "India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130",
+   "posted": "2026-12-18T22:33:21.603294+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
   {
    "company": "Pure Storage",
    "title": "Devops Engineer",
@@ -11,11 +20,29 @@
    "why": ""
   },
   {
+   "company": "Adobe",
+   "title": "Full Stack Engineer",
+   "location": "Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
+   "posted": "2026-12-16T22:33:21.603294+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling Engineer",
+   "location": "2 Locations",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
+   "posted": "2026-12-16T22:33:21.603294+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
    "company": "Mastercard",
    "title": "Software Engineer (Database Developer)",
    "location": "Pune, India",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer--Database-Developer-_R-294983",
-   "posted": "2026-12-15T18:31:19.045495+00:00",
+   "posted": "2026-12-15T22:33:21.603294+00:00",
    "fit": "maybe",
    "why": ""
   }
