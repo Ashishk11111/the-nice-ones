@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18T22:33:21.603294+00:00",
+ "updated": "2026-12-19T01:47:59.457728+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 749,
+   "listed": 746,
    "fresh": 0
   },
   {
    "name": "mongodb",
    "source": "gh",
    "status": "working",
-   "listed": 456,
+   "listed": 455,
    "fresh": 0
   },
   {
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 560,
+   "listed": 563,
    "fresh": 0
   },
   {
@@ -61,14 +61,14 @@
    "name": "stripe",
    "source": "gh",
    "status": "working",
-   "listed": 743,
+   "listed": 742,
    "fresh": 0
   },
   {
    "name": "airbnb",
    "source": "gh",
    "status": "working",
-   "listed": 191,
+   "listed": 189,
    "fresh": 0
   },
   {
@@ -194,28 +194,28 @@
    "name": "Adobe",
    "source": "wd",
    "status": "working",
-   "listed": 63,
+   "listed": 53,
    "fresh": 1
   },
   {
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 252,
+   "listed": 254,
    "fresh": 0
   },
   {
    "name": "NVIDIA",
    "source": "wd",
    "status": "working",
-   "listed": 60,
+   "listed": 80,
    "fresh": 2
   },
   {
    "name": "Mastercard",
    "source": "wd",
    "status": "working",
-   "listed": 40,
+   "listed": 44,
    "fresh": 1
   },
   {
@@ -228,15 +228,15 @@
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 1,
    "fresh": 0
   },
   {
    "name": "Browserstack",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -250,14 +250,14 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 200,
+   "listed": 280,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 11,
    "fresh": 0
   },
   {
@@ -277,16 +277,16 @@
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 40,
+   "fresh": 2
   },
   {
    "name": "Db",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
+   "status": "working",
+   "listed": 20,
+   "fresh": 1
   },
   {
    "name": "Mavenir",
@@ -326,8 +326,8 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "working",
-   "listed": 4,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -368,8 +368,8 @@
   {
    "name": "Clarivate",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 4,
    "fresh": 0
   },
   {
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 131,
+   "listed": 129,
    "fresh": 0
   },
   {
@@ -418,14 +418,14 @@
    "name": "Lyft",
    "source": "gh",
    "status": "working",
-   "listed": 142,
+   "listed": 141,
    "fresh": 0
   },
   {
    "name": "Dropbox",
    "source": "gh",
    "status": "working",
-   "listed": 80,
+   "listed": 78,
    "fresh": 0
   },
   {
@@ -439,56 +439,56 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 310,
+   "listed": 312,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 215,
+   "listed": 214,
    "fresh": 0
   },
   {
    "name": "Brex",
    "source": "gh",
    "status": "working",
-   "listed": 278,
+   "listed": 283,
    "fresh": 0
   },
   {
    "name": "Gusto",
    "source": "gh",
    "status": "working",
-   "listed": 82,
+   "listed": 83,
    "fresh": 0
   },
   {
    "name": "Vercel",
    "source": "gh",
    "status": "working",
-   "listed": 83,
+   "listed": 82,
    "fresh": 0
   },
   {
    "name": "InMobi",
    "source": "gh",
    "status": "working",
-   "listed": 57,
+   "listed": 56,
    "fresh": 0
   },
   {
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 726,
+   "listed": 728,
    "fresh": 0
   },
   {
    "name": "OpenAI",
    "source": "ashby",
    "status": "working",
-   "listed": 908,
+   "listed": 909,
    "fresh": 0
   },
   {
@@ -516,7 +516,7 @@
    "name": "Palantir",
    "source": "lever",
    "status": "working",
-   "listed": 314,
+   "listed": 315,
    "fresh": 0
   },
   {
@@ -586,7 +586,7 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 473,
+   "listed": 469,
    "fresh": 1
   },
   {
@@ -621,7 +621,7 @@
    "name": "Supabase",
    "source": "ashby",
    "status": "working",
-   "listed": 81,
+   "listed": 83,
    "fresh": 0
   },
   {
