@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:58:53.952750+00:00",
+ "updated": "2026-12-19T20:56:19.450914+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -201,28 +201,28 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 248,
+   "listed": 246,
    "fresh": 0
   },
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
    "name": "Broadcom",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 8,
    "fresh": 0
   },
   {
@@ -243,21 +243,21 @@
    "name": "Sprinklr",
    "source": "wd",
    "status": "working",
-   "listed": 9,
+   "listed": 18,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 80,
+   "listed": 220,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 11,
    "fresh": 0
   },
   {
@@ -291,15 +291,15 @@
   {
    "name": "Mavenir",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 2
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -439,14 +439,14 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 314,
+   "listed": 313,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 214,
+   "listed": 215,
    "fresh": 0
   },
   {
@@ -488,7 +488,7 @@
    "name": "OpenAI",
    "source": "ashby",
    "status": "working",
-   "listed": 907,
+   "listed": 906,
    "fresh": 0
   },
   {
