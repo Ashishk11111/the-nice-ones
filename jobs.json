@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-19T13:43:25.337152+00:00",
+ "updated": "2026-12-19T17:58:53.952750+00:00",
  "jobs": [
+  {
+   "company": "Mavenir",
+   "title": "SW Application Development Engineer",
+   "location": "Bangalore, India",
+   "url": "https://mavenir.wd1.myworkdayjobs.com/Mavenir_Careers/job/Bangalore-India/SW-Application-Development-Engineer_R0015890",
+   "posted": "2026-12-17T17:58:53.952750+00:00",
+   "fit": "maybe",
+   "why": ""
+  },
   {
    "company": "Pure Storage",
    "title": "Devops Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8476128",
    "posted": "2026-12-16T23:21:22-05:00",
+   "fit": "maybe",
+   "why": ""
+  },
+  {
+   "company": "Mavenir",
+   "title": "NBIOT L2 Engineer",
+   "location": "Bangalore, India",
+   "url": "https://mavenir.wd1.myworkdayjobs.com/Mavenir_Careers/job/Bangalore-India/NBIOT-L2-Engineer_R0016762",
+   "posted": "2026-12-16T17:58:53.952750+00:00",
    "fit": "maybe",
    "why": ""
   }
