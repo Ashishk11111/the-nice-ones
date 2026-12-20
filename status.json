@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:53:04.991589+00:00",
+ "updated": "2026-12-20T08:53:25.000073+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -19,7 +19,7 @@
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 561,
+   "listed": 560,
    "fresh": 0
   },
   {
@@ -194,8 +194,8 @@
    "name": "Adobe",
    "source": "wd",
    "status": "working",
-   "listed": 20,
-   "fresh": 1
+   "listed": 43,
+   "fresh": 0
   },
   {
    "name": "Salesforce",
@@ -207,22 +207,22 @@
   {
    "name": "NVIDIA",
    "source": "wd",
+   "status": "working",
+   "listed": 40,
+   "fresh": 1
+  },
+  {
+   "name": "Mastercard",
+   "source": "wd",
    "status": "failed",
    "listed": 0,
    "fresh": 0
   },
   {
-   "name": "Mastercard",
-   "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 0
-  },
-  {
    "name": "Broadcom",
    "source": "wd",
-   "status": "working",
-   "listed": 4,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -242,15 +242,15 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 240,
+   "listed": 402,
    "fresh": 0
   },
   {
@@ -277,15 +277,15 @@
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 40,
    "fresh": 0
   },
   {
    "name": "Db",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -298,8 +298,8 @@
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -361,8 +361,8 @@
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 2,
    "fresh": 0
   },
   {
@@ -488,7 +488,7 @@
    "name": "OpenAI",
    "source": "ashby",
    "status": "working",
-   "listed": 906,
+   "listed": 904,
    "fresh": 0
   },
   {
@@ -530,7 +530,7 @@
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 345,
+   "listed": 344,
    "fresh": 0
   },
   {
@@ -587,7 +587,7 @@
    "source": "gh",
    "status": "working",
    "listed": 468,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "name": "Confluent",
@@ -656,7 +656,7 @@
    "name": "Sumo Logic",
    "source": "gh",
    "status": "working",
-   "listed": 25,
+   "listed": 26,
    "fresh": 0
   },
   {
