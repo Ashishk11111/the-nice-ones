@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T08:53:25.000073+00:00",
+ "updated": "2026-12-20T14:58:40.130240+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 745,
+   "listed": 744,
    "fresh": 0
   },
   {
@@ -47,7 +47,7 @@
    "name": "rubrik",
    "source": "gh",
    "status": "working",
-   "listed": 240,
+   "listed": 241,
    "fresh": 0
   },
   {
@@ -68,7 +68,7 @@
    "name": "airbnb",
    "source": "gh",
    "status": "working",
-   "listed": 189,
+   "listed": 190,
    "fresh": 0
   },
   {
@@ -194,7 +194,7 @@
    "name": "Adobe",
    "source": "wd",
    "status": "working",
-   "listed": 43,
+   "listed": 70,
    "fresh": 0
   },
   {
@@ -208,14 +208,14 @@
    "name": "NVIDIA",
    "source": "wd",
    "status": "working",
-   "listed": 40,
+   "listed": 60,
    "fresh": 1
   },
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 3,
    "fresh": 0
   },
   {
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 402,
+   "listed": 220,
    "fresh": 0
   },
   {
@@ -278,14 +278,14 @@
    "name": "Motorolasolutions",
    "source": "wd",
    "status": "working",
-   "listed": 40,
+   "listed": 86,
    "fresh": 0
   },
   {
    "name": "Db",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -312,8 +312,8 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 40,
    "fresh": 0
   },
   {
@@ -326,15 +326,15 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 13,
    "fresh": 0
   },
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 5,
    "fresh": 0
   },
   {
@@ -354,15 +354,15 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 40,
    "fresh": 0
   },
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "working",
-   "listed": 2,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -467,7 +467,7 @@
    "name": "Vercel",
    "source": "gh",
    "status": "working",
-   "listed": 82,
+   "listed": 81,
    "fresh": 0
   },
   {
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 727,
+   "listed": 725,
    "fresh": 0
   },
   {
@@ -530,7 +530,7 @@
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 344,
+   "listed": 343,
    "fresh": 0
   },
   {
@@ -656,7 +656,7 @@
    "name": "Sumo Logic",
    "source": "gh",
    "status": "working",
-   "listed": 26,
+   "listed": 25,
    "fresh": 0
   },
   {
