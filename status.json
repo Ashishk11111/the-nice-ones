@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:05:30.182066+00:00",
+ "updated": "2026-12-20T22:57:40.267858+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -193,8 +193,8 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "working",
-   "listed": 14,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -207,36 +207,36 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "working",
-   "listed": 36,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
    "name": "Broadcom",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 8,
    "fresh": 0
   },
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Browserstack",
    "source": "wd",
-   "status": "working",
-   "listed": 26,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -250,14 +250,14 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 591,
+   "listed": 220,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 11,
    "fresh": 0
   },
   {
@@ -270,15 +270,15 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 2
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -292,21 +292,21 @@
    "name": "Mavenir",
    "source": "wd",
    "status": "working",
-   "listed": 11,
+   "listed": 33,
    "fresh": 1
   },
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "working",
-   "listed": 44,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Flexerasoftware",
    "source": "wd",
-   "status": "working",
-   "listed": 4,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -333,8 +333,8 @@
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -348,28 +348,28 @@
    "name": "Fico",
    "source": "wd",
    "status": "working",
-   "listed": 1,
+   "listed": 2,
    "fresh": 0
   },
   {
    "name": "Jda",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "working",
-   "listed": 13,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Clarivate",
    "source": "wd",
-   "status": "working",
-   "listed": 5,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 129,
+   "listed": 128,
    "fresh": 0
   },
   {
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 725,
+   "listed": 724,
    "fresh": 0
   },
   {
@@ -544,7 +544,7 @@
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 41,
+   "listed": 40,
    "fresh": 0
   },
   {
@@ -586,7 +586,7 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 469,
+   "listed": 470,
    "fresh": 0
   },
   {
