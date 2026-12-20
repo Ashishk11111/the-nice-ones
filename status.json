@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:40:57.452360+00:00",
+ "updated": "2026-12-20T02:53:04.991589+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -33,7 +33,7 @@
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 324,
+   "listed": 323,
    "fresh": 0
   },
   {
@@ -96,7 +96,7 @@
    "name": "razorpaysoftwareprivatelimited",
    "source": "gh",
    "status": "working",
-   "listed": 25,
+   "listed": 24,
    "fresh": 0
   },
   {
@@ -110,7 +110,7 @@
    "name": "scopely",
    "source": "gh",
    "status": "working",
-   "listed": 152,
+   "listed": 154,
    "fresh": 0
   },
   {
@@ -194,7 +194,7 @@
    "name": "Adobe",
    "source": "wd",
    "status": "working",
-   "listed": 29,
+   "listed": 20,
    "fresh": 1
   },
   {
@@ -207,22 +207,22 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "working",
-   "listed": 80,
-   "fresh": 1
-  },
-  {
-   "name": "Mastercard",
-   "source": "wd",
    "status": "failed",
    "listed": 0,
    "fresh": 0
   },
   {
+   "name": "Mastercard",
+   "source": "wd",
+   "status": "working",
+   "listed": 20,
+   "fresh": 0
+  },
+  {
    "name": "Broadcom",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 4,
    "fresh": 0
   },
   {
@@ -242,15 +242,15 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 1,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 280,
+   "listed": 240,
    "fresh": 0
   },
   {
@@ -270,9 +270,9 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 7
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Motorolasolutions",
@@ -284,8 +284,8 @@
   {
    "name": "Db",
    "source": "wd",
-   "status": "working",
-   "listed": 10,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -298,8 +298,8 @@
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -326,8 +326,8 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "working",
-   "listed": 9,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -354,8 +354,8 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -607,7 +607,7 @@
    "name": "Notion",
    "source": "ashby",
    "status": "working",
-   "listed": 173,
+   "listed": 172,
    "fresh": 0
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 324,
+   "listed": 323,
    "fresh": 0
   },
   {
