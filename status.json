@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-21T01:48:28.063164+00:00",
+ "updated": "2026-12-21T08:06:33.527744+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 744,
+   "listed": 745,
    "fresh": 0
   },
   {
    "name": "mongodb",
    "source": "gh",
    "status": "working",
-   "listed": 455,
+   "listed": 454,
    "fresh": 0
   },
   {
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 560,
+   "listed": 561,
    "fresh": 0
   },
   {
@@ -40,14 +40,14 @@
    "name": "okta",
    "source": "gh",
    "status": "working",
-   "listed": 330,
+   "listed": 332,
    "fresh": 0
   },
   {
    "name": "rubrik",
    "source": "gh",
    "status": "working",
-   "listed": 241,
+   "listed": 240,
    "fresh": 0
   },
   {
@@ -61,14 +61,14 @@
    "name": "stripe",
    "source": "gh",
    "status": "working",
-   "listed": 740,
+   "listed": 739,
    "fresh": 0
   },
   {
    "name": "airbnb",
    "source": "gh",
    "status": "working",
-   "listed": 190,
+   "listed": 188,
    "fresh": 0
   },
   {
@@ -82,7 +82,7 @@
    "name": "fivetran",
    "source": "gh",
    "status": "working",
-   "listed": 168,
+   "listed": 166,
    "fresh": 0
   },
   {
@@ -96,7 +96,7 @@
    "name": "razorpaysoftwareprivatelimited",
    "source": "gh",
    "status": "working",
-   "listed": 24,
+   "listed": 22,
    "fresh": 0
   },
   {
@@ -131,7 +131,7 @@
    "name": "dunnhumby",
    "source": "gh",
    "status": "working",
-   "listed": 34,
+   "listed": 33,
    "fresh": 0
   },
   {
@@ -159,14 +159,14 @@
    "name": "cred",
    "source": "lever",
    "status": "working",
-   "listed": 14,
+   "listed": 16,
    "fresh": 0
   },
   {
    "name": "meesho",
    "source": "lever",
    "status": "working",
-   "listed": 64,
+   "listed": 63,
    "fresh": 0
   },
   {
@@ -201,8 +201,8 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 243,
-   "fresh": 0
+   "listed": 242,
+   "fresh": 1
   },
   {
    "name": "NVIDIA",
@@ -250,8 +250,8 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 140,
-   "fresh": 0
+   "listed": 160,
+   "fresh": 1
   },
   {
    "name": "Zendesk",
@@ -376,14 +376,14 @@
    "name": "Datadog",
    "source": "gh",
    "status": "working",
-   "listed": 392,
+   "listed": 396,
    "fresh": 0
   },
   {
    "name": "GitLab",
    "source": "gh",
    "status": "working",
-   "listed": 228,
+   "listed": 227,
    "fresh": 0
   },
   {
@@ -439,14 +439,14 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 309,
+   "listed": 308,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 215,
+   "listed": 214,
    "fresh": 0
   },
   {
@@ -474,21 +474,21 @@
    "name": "InMobi",
    "source": "gh",
    "status": "working",
-   "listed": 56,
+   "listed": 55,
    "fresh": 0
   },
   {
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 724,
+   "listed": 723,
    "fresh": 0
   },
   {
    "name": "OpenAI",
    "source": "ashby",
    "status": "working",
-   "listed": 904,
+   "listed": 907,
    "fresh": 0
   },
   {
@@ -523,14 +523,14 @@
    "name": "Snowflake",
    "source": "ashby",
    "status": "working",
-   "listed": 405,
+   "listed": 404,
    "fresh": 0
   },
   {
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 342,
+   "listed": 341,
    "fresh": 0
   },
   {
@@ -544,14 +544,14 @@
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 40,
+   "listed": 39,
    "fresh": 0
   },
   {
    "name": "Netskope",
    "source": "gh",
    "status": "working",
-   "listed": 132,
+   "listed": 131,
    "fresh": 0
   },
   {
@@ -579,14 +579,14 @@
    "name": "Druva",
    "source": "gh",
    "status": "working",
-   "listed": 18,
+   "listed": 19,
    "fresh": 0
   },
   {
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 470,
+   "listed": 469,
    "fresh": 0
   },
   {
@@ -600,7 +600,7 @@
    "name": "Paytm",
    "source": "lever",
    "status": "working",
-   "listed": 188,
+   "listed": 189,
    "fresh": 0
   },
   {
