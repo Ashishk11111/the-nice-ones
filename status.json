@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:55:32.248243+00:00",
+ "updated": "2026-12-26T07:58:51.355723+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -110,7 +110,7 @@
    "name": "scopely",
    "source": "gh",
    "status": "working",
-   "listed": 158,
+   "listed": 159,
    "fresh": 0
   },
   {
@@ -201,14 +201,14 @@
    "name": "Salesforce",
    "source": "wd",
    "status": "working",
-   "listed": 175,
+   "listed": 171,
    "fresh": 0
   },
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -235,22 +235,22 @@
   {
    "name": "Browserstack",
    "source": "wd",
-   "status": "working",
-   "listed": 19,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "working",
-   "listed": 10,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 240,
+   "listed": 259,
    "fresh": 0
   },
   {
@@ -277,8 +277,8 @@
   {
    "name": "Motorolasolutions",
    "source": "wd",
-   "status": "working",
-   "listed": 40,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -291,8 +291,8 @@
   {
    "name": "Mavenir",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -312,8 +312,8 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -333,15 +333,15 @@
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "working",
-   "listed": 9,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Hitachi",
    "source": "wd",
-   "status": "working",
-   "listed": 13,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 136,
+   "listed": 135,
    "fresh": 0
   },
   {
@@ -523,7 +523,7 @@
    "name": "Snowflake",
    "source": "ashby",
    "status": "working",
-   "listed": 399,
+   "listed": 398,
    "fresh": 0
   },
   {
@@ -586,7 +586,7 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 454,
+   "listed": 455,
    "fresh": 0
   },
   {
