@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:45:29.048682+00:00",
+ "updated": "2026-12-26T01:55:32.248243+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -207,8 +207,8 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -242,15 +242,15 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 10,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 240,
    "fresh": 0
   },
   {
@@ -291,8 +291,8 @@
   {
    "name": "Mavenir",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -312,8 +312,8 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 1,
    "fresh": 0
   },
   {
@@ -333,15 +333,15 @@
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 9,
    "fresh": 0
   },
   {
    "name": "Hitachi",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 13,
    "fresh": 0
   },
   {
@@ -354,9 +354,9 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 1
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Genesys",
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 312,
+   "listed": 311,
    "fresh": 0
   },
   {
