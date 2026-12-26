@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:13:25.678206+00:00",
+ "updated": "2026-12-26T23:14:12.471568+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 199,
+   "listed": 139,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 312,
+   "listed": 313,
    "fresh": 0
   },
   {
@@ -495,7 +495,7 @@
    "name": "Perplexity",
    "source": "ashby",
    "status": "working",
-   "listed": 152,
+   "listed": 153,
    "fresh": 0
   },
   {
