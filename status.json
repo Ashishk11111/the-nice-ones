@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T10:50:16.703631+00:00",
+ "updated": "2026-12-27T17:12:00.803257+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 717,
+   "listed": 716,
    "fresh": 0
   },
   {
@@ -61,7 +61,7 @@
    "name": "stripe",
    "source": "gh",
    "status": "working",
-   "listed": 721,
+   "listed": 722,
    "fresh": 0
   },
   {
@@ -214,8 +214,8 @@
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 3,
    "fresh": 0
   },
   {
@@ -242,8 +242,8 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 10,
    "fresh": 0
   },
   {
@@ -256,8 +256,8 @@
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 8,
    "fresh": 0
   },
   {
@@ -270,8 +270,8 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -284,8 +284,8 @@
   {
    "name": "Db",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 18,
    "fresh": 0
   },
   {
@@ -305,8 +305,8 @@
   {
    "name": "Flexerasoftware",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 2,
    "fresh": 0
   },
   {
@@ -368,8 +368,8 @@
   {
    "name": "Clarivate",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 4,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 324,
+   "listed": 319,
    "fresh": 0
   },
   {
@@ -530,7 +530,7 @@
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 320,
+   "listed": 319,
    "fresh": 0
   },
   {
@@ -600,7 +600,7 @@
    "name": "Paytm",
    "source": "lever",
    "status": "working",
-   "listed": 188,
+   "listed": 187,
    "fresh": 0
   },
   {
