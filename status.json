@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:30:12.659671+00:00",
+ "updated": "2026-12-27T10:50:16.703631+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -89,14 +89,14 @@
    "name": "scaleai",
    "source": "gh",
    "status": "working",
-   "listed": 145,
+   "listed": 150,
    "fresh": 0
   },
   {
    "name": "razorpaysoftwareprivatelimited",
    "source": "gh",
    "status": "working",
-   "listed": 20,
+   "listed": 19,
    "fresh": 0
   },
   {
@@ -228,8 +228,8 @@
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -250,7 +250,7 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 280,
+   "listed": 200,
    "fresh": 0
   },
   {
@@ -284,8 +284,8 @@
   {
    "name": "Db",
    "source": "wd",
-   "status": "working",
-   "listed": 18,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -326,8 +326,8 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "working",
-   "listed": 13,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -340,8 +340,8 @@
   {
    "name": "Hitachi",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -439,14 +439,14 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 312,
+   "listed": 324,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 217,
+   "listed": 218,
    "fresh": 0
   },
   {
@@ -544,7 +544,7 @@
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 34,
+   "listed": 33,
    "fresh": 0
   },
   {
@@ -586,8 +586,8 @@
    "name": "Pure Storage",
    "source": "gh",
    "status": "working",
-   "listed": 455,
-   "fresh": 0
+   "listed": 456,
+   "fresh": 1
   },
   {
    "name": "Confluent",
@@ -635,7 +635,7 @@
    "name": "Scale AI",
    "source": "gh",
    "status": "working",
-   "listed": 145,
+   "listed": 150,
    "fresh": 0
   },
   {
