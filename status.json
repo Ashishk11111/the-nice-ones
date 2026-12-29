@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T11:50:55.142868+00:00",
+ "updated": "2026-12-29T19:24:46.807457+00:00",
  "companies": [
   {
    "name": "databricks",
    "source": "gh",
    "status": "working",
-   "listed": 695,
+   "listed": 690,
    "fresh": 0
   },
   {
@@ -19,7 +19,7 @@
    "name": "cloudflare",
    "source": "gh",
    "status": "working",
-   "listed": 536,
+   "listed": 534,
    "fresh": 0
   },
   {
@@ -33,21 +33,21 @@
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 311,
+   "listed": 298,
    "fresh": 0
   },
   {
    "name": "okta",
    "source": "gh",
    "status": "working",
-   "listed": 308,
+   "listed": 309,
    "fresh": 0
   },
   {
    "name": "rubrik",
    "source": "gh",
    "status": "working",
-   "listed": 233,
+   "listed": 232,
    "fresh": 0
   },
   {
@@ -193,8 +193,8 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -202,20 +202,20 @@
    "source": "wd",
    "status": "working",
    "listed": 170,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 16,
    "fresh": 0
   },
   {
    "name": "Mastercard",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 3,
    "fresh": 0
   },
   {
@@ -250,14 +250,14 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 252,
+   "listed": 200,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 12,
    "fresh": 0
   },
   {
@@ -326,22 +326,22 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 9,
    "fresh": 0
   },
   {
    "name": "Ciena",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 3,
    "fresh": 0
   },
   {
    "name": "Hitachi",
    "source": "wd",
-   "status": "working",
-   "listed": 12,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -361,8 +361,8 @@
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 15,
    "fresh": 0
   },
   {
@@ -376,7 +376,7 @@
    "name": "Datadog",
    "source": "gh",
    "status": "working",
-   "listed": 375,
+   "listed": 374,
    "fresh": 0
   },
   {
@@ -425,7 +425,7 @@
    "name": "Dropbox",
    "source": "gh",
    "status": "working",
-   "listed": 84,
+   "listed": 86,
    "fresh": 0
   },
   {
@@ -439,14 +439,14 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 317,
+   "listed": 315,
    "fresh": 0
   },
   {
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 214,
+   "listed": 215,
    "fresh": 0
   },
   {
@@ -460,7 +460,7 @@
    "name": "Gusto",
    "source": "gh",
    "status": "working",
-   "listed": 85,
+   "listed": 86,
    "fresh": 0
   },
   {
@@ -509,7 +509,7 @@
    "name": "Plaid",
    "source": "ashby",
    "status": "working",
-   "listed": 126,
+   "listed": 124,
    "fresh": 0
   },
   {
@@ -523,14 +523,14 @@
    "name": "Snowflake",
    "source": "ashby",
    "status": "working",
-   "listed": 392,
+   "listed": 393,
    "fresh": 0
   },
   {
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 307,
+   "listed": 309,
    "fresh": 0
   },
   {
@@ -544,14 +544,14 @@
    "name": "New Relic",
    "source": "gh",
    "status": "working",
-   "listed": 33,
+   "listed": 34,
    "fresh": 0
   },
   {
    "name": "Netskope",
    "source": "gh",
    "status": "working",
-   "listed": 131,
+   "listed": 130,
    "fresh": 0
   },
   {
@@ -600,7 +600,7 @@
    "name": "Paytm",
    "source": "lever",
    "status": "working",
-   "listed": 187,
+   "listed": 188,
    "fresh": 0
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 311,
+   "listed": 298,
    "fresh": 0
   },
   {
