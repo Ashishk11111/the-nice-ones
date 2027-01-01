@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:01:33.835059+00:00",
+ "updated": "2027-01-01T09:01:37.187697+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -12,7 +12,7 @@
    "name": "mongodb",
    "source": "gh",
    "status": "working",
-   "listed": 427,
+   "listed": 426,
    "fresh": 0
   },
   {
@@ -33,7 +33,7 @@
    "name": "elastic",
    "source": "gh",
    "status": "working",
-   "listed": 294,
+   "listed": 293,
    "fresh": 0
   },
   {
@@ -235,8 +235,8 @@
   {
    "name": "Browserstack",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -250,14 +250,14 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 36,
+   "listed": 520,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "working",
-   "listed": 12,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -270,23 +270,23 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
-   "fresh": 0
-  },
-  {
-   "name": "Motorolasolutions",
-   "source": "wd",
    "status": "working",
    "listed": 20,
    "fresh": 0
   },
   {
-   "name": "Db",
+   "name": "Motorolasolutions",
    "source": "wd",
    "status": "failed",
    "listed": 0,
    "fresh": 0
+  },
+  {
+   "name": "Db",
+   "source": "wd",
+   "status": "working",
+   "listed": 20,
+   "fresh": 1
   },
   {
    "name": "Mavenir",
@@ -298,8 +298,8 @@
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -312,8 +312,8 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -326,8 +326,8 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "working",
-   "listed": 7,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -368,8 +368,8 @@
   {
    "name": "Clarivate",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 4,
    "fresh": 0
   },
   {
@@ -446,7 +446,7 @@
    "name": "Robinhood",
    "source": "gh",
    "status": "working",
-   "listed": 214,
+   "listed": 199,
    "fresh": 0
   },
   {
@@ -649,7 +649,7 @@
    "name": "Elastic",
    "source": "gh",
    "status": "working",
-   "listed": 294,
+   "listed": 293,
    "fresh": 0
   },
   {
