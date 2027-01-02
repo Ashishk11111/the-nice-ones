@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:51:04.520862+00:00",
+ "updated": "2027-01-02T17:41:40.910976+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -194,7 +194,7 @@
    "name": "Adobe",
    "source": "wd",
    "status": "working",
-   "listed": 20,
+   "listed": 13,
    "fresh": 0
   },
   {
@@ -207,8 +207,8 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "working",
-   "listed": 56,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -221,15 +221,15 @@
   {
    "name": "Broadcom",
    "source": "wd",
-   "status": "working",
-   "listed": 6,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -243,14 +243,14 @@
    "name": "Sprinklr",
    "source": "wd",
    "status": "working",
-   "listed": 11,
+   "listed": 1,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 234,
+   "listed": 525,
    "fresh": 0
   },
   {
@@ -278,7 +278,7 @@
    "name": "Motorolasolutions",
    "source": "wd",
    "status": "working",
-   "listed": 20,
+   "listed": 27,
    "fresh": 0
   },
   {
@@ -312,8 +312,8 @@
   {
    "name": "Aptiv",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -326,8 +326,8 @@
   {
    "name": "Transunion",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 11,
    "fresh": 0
   },
   {
@@ -354,8 +354,8 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "working",
-   "listed": 21,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -376,7 +376,7 @@
    "name": "Datadog",
    "source": "gh",
    "status": "working",
-   "listed": 373,
+   "listed": 378,
    "fresh": 0
   },
   {
@@ -425,7 +425,7 @@
    "name": "Dropbox",
    "source": "gh",
    "status": "working",
-   "listed": 88,
+   "listed": 87,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 311,
+   "listed": 309,
    "fresh": 0
   },
   {
