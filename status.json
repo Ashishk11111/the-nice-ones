@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:00:14.570536+00:00",
+ "updated": "2027-01-02T04:06:47.415142+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -75,14 +75,14 @@
    "name": "coinbase",
    "source": "gh",
    "status": "working",
-   "listed": 211,
+   "listed": 210,
    "fresh": 0
   },
   {
    "name": "fivetran",
    "source": "gh",
    "status": "working",
-   "listed": 168,
+   "listed": 169,
    "fresh": 0
   },
   {
@@ -228,15 +228,15 @@
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "working",
-   "listed": 1,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
    "name": "Browserstack",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -250,14 +250,14 @@
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 220,
+   "listed": 180,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "working",
-   "listed": 12,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -270,23 +270,23 @@
   {
    "name": "Philips",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
-   "fresh": 0
-  },
-  {
-   "name": "Motorolasolutions",
-   "source": "wd",
    "status": "failed",
    "listed": 0,
    "fresh": 0
   },
   {
-   "name": "Db",
+   "name": "Motorolasolutions",
    "source": "wd",
    "status": "working",
-   "listed": 18,
-   "fresh": 1
+   "listed": 20,
+   "fresh": 0
+  },
+  {
+   "name": "Db",
+   "source": "wd",
+   "status": "failed",
+   "listed": 0,
+   "fresh": 0
   },
   {
    "name": "Mavenir",
@@ -298,8 +298,8 @@
   {
    "name": "Aveva",
    "source": "wd",
-   "status": "working",
-   "listed": 51,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -340,8 +340,8 @@
   {
    "name": "Hitachi",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -361,8 +361,8 @@
   {
    "name": "Genesys",
    "source": "wd",
-   "status": "working",
-   "listed": 20,
+   "status": "failed",
+   "listed": 0,
    "fresh": 0
   },
   {
@@ -383,7 +383,7 @@
    "name": "GitLab",
    "source": "gh",
    "status": "working",
-   "listed": 242,
+   "listed": 240,
    "fresh": 0
   },
   {
@@ -439,7 +439,7 @@
    "name": "Samsara",
    "source": "gh",
    "status": "working",
-   "listed": 309,
+   "listed": 311,
    "fresh": 0
   },
   {
@@ -481,7 +481,7 @@
    "name": "Anthropic",
    "source": "gh",
    "status": "working",
-   "listed": 736,
+   "listed": 737,
    "fresh": 0
   },
   {
@@ -537,7 +537,7 @@
    "name": "PagerDuty",
    "source": "gh",
    "status": "working",
-   "listed": 47,
+   "listed": 48,
    "fresh": 0
   },
   {
