@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:06:47.415142+00:00",
+ "updated": "2027-01-02T11:51:04.520862+00:00",
  "companies": [
   {
    "name": "databricks",
@@ -193,8 +193,8 @@
   {
    "name": "Adobe",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 20,
    "fresh": 0
   },
   {
@@ -207,8 +207,8 @@
   {
    "name": "NVIDIA",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 56,
    "fresh": 0
   },
   {
@@ -221,15 +221,15 @@
   {
    "name": "Broadcom",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 6,
    "fresh": 0
   },
   {
    "name": "Autodesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 1,
    "fresh": 0
   },
   {
@@ -242,22 +242,22 @@
   {
    "name": "Sprinklr",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 11,
    "fresh": 0
   },
   {
    "name": "Walmart",
    "source": "wd",
    "status": "working",
-   "listed": 180,
+   "listed": 234,
    "fresh": 0
   },
   {
    "name": "Zendesk",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 9,
    "fresh": 0
   },
   {
@@ -354,8 +354,8 @@
   {
    "name": "Jda",
    "source": "wd",
-   "status": "failed",
-   "listed": 0,
+   "status": "working",
+   "listed": 21,
    "fresh": 0
   },
   {
@@ -390,7 +390,7 @@
    "name": "Pinterest",
    "source": "gh",
    "status": "working",
-   "listed": 136,
+   "listed": 135,
    "fresh": 0
   },
   {
@@ -530,14 +530,14 @@
    "name": "Zscaler",
    "source": "gh",
    "status": "working",
-   "listed": 303,
+   "listed": 304,
    "fresh": 0
   },
   {
    "name": "PagerDuty",
    "source": "gh",
    "status": "working",
-   "listed": 48,
+   "listed": 47,
    "fresh": 0
   },
   {
